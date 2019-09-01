@@ -2,4 +2,5 @@ Welcome to the BookMenus wiki! BookMenus is a plugin for Sponge that gives you t
 
 Book Menus adds in a single base command with several subcommands. 
 * '/book'
+
 To see what this command, and its subcommands do, check out the Commands page!
